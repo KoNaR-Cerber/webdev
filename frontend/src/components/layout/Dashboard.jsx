@@ -29,7 +29,7 @@ const Dashboard = () => {
     { i: 'camera_controls', x: 2, y: 10, w: 2, h: 6},
     { i: 'actions', x: 4, y: 10, w: 2, h: 6 },
     //{ i: 'speeds', x: 8, y: 10, w: 4, h: 8 },
-    { i: 'gps', x: 6, y: 10, w: 2, h: 6},
+    { i: 'gps', x: 6, y: 10, w: 6, h: 10},
     // { i: 'telemetry', x: 8, y: 5, w: 4, h: 5 },
   
   ];
